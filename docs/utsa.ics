@@ -138,4 +138,14 @@ DESCRIPTION:Tulsa Golden Hurricane at UTSA Roadrunners\nWeek 13\nTV: ESPN\n
  https://www.espn.com/college-football/game/_/gameId/401862840
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:espn-401869532-utsa@sports-cal
+DTSTAMP:20261206T010000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:TBD @ UTSA
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:TBD at UTSA Roadrunners\nWeek 14\nTV: ABC\nhttps://www.espn.com
+ /college-football/game/_/gameId/401869532
+END:VEVENT
 END:VCALENDAR

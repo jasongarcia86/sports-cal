@@ -138,4 +138,14 @@ DESCRIPTION:Texas Longhorns at Texas A&M Aggies\nWeek 13\nTV: ABC\, ERADM\n
  https://www.espn.com/college-football/game/_/gameId/401856756
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:espn-401869545-longhorns@sports-cal
+DTSTAMP:20261205T210000Z
+DTSTART:20261205T210000Z
+DTEND:20261206T003000Z
+SUMMARY:TEX VS UGA
+LOCATION:Mercedes-Benz Stadium\, Atlanta\, GA
+DESCRIPTION:Texas Longhorns at Georgia Bulldogs\nWeek 14\nTV: ABC\nhttps://
+ www.espn.com/college-football/game/_/gameId/401869545
+END:VEVENT
 END:VCALENDAR
