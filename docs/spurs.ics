@@ -291,6 +291,7 @@ SUMMARY:BOS @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:Boston Celtics at San Antonio Spurs\nTV: NBA TV\, DAZN SAS\nhtt
  ps://www.espn.com/nba/game/_/gameId/401910052
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910066-spurs@sports-cal
