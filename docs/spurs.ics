@@ -302,6 +302,7 @@ SUMMARY:SA @ MIL
 LOCATION:Fiserv Forum\, Milwaukee\, WI
 DESCRIPTION:San Antonio Spurs at Milwaukee Bucks\nTV: MyMi\, Bucks App\, DA
  ZN SAS\nhttps://www.espn.com/nba/game/_/gameId/401910066
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910088-spurs@sports-cal
