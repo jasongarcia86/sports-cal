@@ -313,6 +313,7 @@ SUMMARY:TOR @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:Toronto Raptors at San Antonio Spurs\nhttps://www.espn.com/nba/
  game/_/gameId/401910088
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401909451-spurs@sports-cal
