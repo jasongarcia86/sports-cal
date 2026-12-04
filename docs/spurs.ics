@@ -802,8 +802,8 @@ DTSTART:20270325T230000Z
 DTEND:20270326T013000Z
 SUMMARY:SA @ IND
 LOCATION:Gainbridge Fieldhouse\, Indianapolis\, IN
-DESCRIPTION:San Antonio Spurs at Indiana Pacers\nTV: DAZN SAS\nhttps://www.
- espn.com/nba/game/_/gameId/401910813
+DESCRIPTION:San Antonio Spurs at Indiana Pacers\nTV: DAZN SAS\, DAZN IND\nh
+ ttps://www.espn.com/nba/game/_/gameId/401910813
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910824-spurs@sports-cal
