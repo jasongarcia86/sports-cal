@@ -324,6 +324,7 @@ SUMMARY:SA @ DAL
 LOCATION:American Airlines Center\, Dallas\, TX
 DESCRIPTION:San Antonio Spurs at Dallas Mavericks\nTV: Prime Video\, DAZN S
  AS\nhttps://www.espn.com/nba/game/_/gameId/401909451
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910102-spurs@sports-cal
