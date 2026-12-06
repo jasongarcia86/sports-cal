@@ -149,4 +149,14 @@ DESCRIPTION:Texas Longhorns at Georgia Bulldogs\nWeek 14\nTV: ABC\nhttps://
  www.espn.com/college-football/game/_/gameId/401869545
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874297-longhorns@sports-cal
+DTSTAMP:20261219T203000Z
+DTSTART:20261219T203000Z
+DTEND:20261220T000000Z
+SUMMARY:BOIS @ TEX
+LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
+DESCRIPTION:Boise State Broncos at Texas Longhorns\nBowls\nTV: TNT\, TBS\, 
+ truTV\nhttps://www.espn.com/college-football/game/_/gameId/401874297
+END:VEVENT
 END:VCALENDAR
