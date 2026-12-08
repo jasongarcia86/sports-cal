@@ -333,8 +333,8 @@ DTSTART:20261209T023000Z
 DTEND:20261209T050000Z
 SUMMARY:SA @ MEM
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: Prime Video\nhttps:
- //www.espn.com/nba/game/_/gameId/401937080
+DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: Prime Video\, ERADM
+ \nhttps://www.espn.com/nba/game/_/gameId/401937080
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910102-spurs@sports-cal
