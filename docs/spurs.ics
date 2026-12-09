@@ -335,6 +335,17 @@ SUMMARY:SA @ MEM
 LOCATION:FedExForum\, Memphis\, TN
 DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: Prime Video\, ERADM
  \nhttps://www.espn.com/nba/game/_/gameId/401937080
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401909456-spurs@sports-cal
+DTSTAMP:20261212T010000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T033000Z
+SUMMARY:SA VS BOS
+LOCATION:Hinkle Fieldhouse\, Indianapolis\, IN
+DESCRIPTION:San Antonio Spurs at Boston Celtics\nTV: Prime Video\, ERADM\nh
+ ttps://www.espn.com/nba/game/_/gameId/401909456
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910102-spurs@sports-cal
