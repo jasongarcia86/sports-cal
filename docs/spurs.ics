@@ -368,6 +368,7 @@ SUMMARY:SA @ CLE
 LOCATION:Rocket Arena\, Cleveland\, OH
 DESCRIPTION:San Antonio Spurs at Cleveland Cavaliers\nTV: NBC\nhttps://www.
  espn.com/nba/game/_/gameId/401910115
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910123-spurs@sports-cal
