@@ -379,6 +379,7 @@ SUMMARY:SA @ TOR
 LOCATION:Scotiabank Arena\, Toronto\, ON
 DESCRIPTION:San Antonio Spurs at Toronto Raptors\nTV: DAZN SAS\nhttps://www
  .espn.com/nba/game/_/gameId/401910123
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910144-spurs@sports-cal
