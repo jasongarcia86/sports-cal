@@ -388,8 +388,8 @@ DTSTART:20261219T010000Z
 DTEND:20261219T033000Z
 SUMMARY:CHI @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:Chicago Bulls at San Antonio Spurs\nTV: DAZN SAS\nhttps://www.e
- spn.com/nba/game/_/gameId/401910144
+DESCRIPTION:Chicago Bulls at San Antonio Spurs\nTV: NBA League Pass\, DAZN 
+ SAS\nhttps://www.espn.com/nba/game/_/gameId/401910144
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910155-spurs@sports-cal
@@ -398,8 +398,9 @@ DTSTART:20261221T000000Z
 DTEND:20261221T023000Z
 SUMMARY:SA @ NO
 LOCATION:Smoothie King Center\, New Orleans\, LA
-DESCRIPTION:San Antonio Spurs at New Orleans Pelicans\nTV: GCSEN\, Pelicans
- .com\, DAZN SAS\nhttps://www.espn.com/nba/game/_/gameId/401910155
+DESCRIPTION:San Antonio Spurs at New Orleans Pelicans\nTV: NBA League Pass\
+ , GCSEN\, Pelicans.com\, DAZN SAS\nhttps://www.espn.com/nba/game/_/gameId/
+ 401910155
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910166-spurs@sports-cal
@@ -408,8 +409,8 @@ DTSTART:20261222T010000Z
 DTEND:20261222T033000Z
 SUMMARY:MIL @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:Milwaukee Bucks at San Antonio Spurs\nTV: DAZN SAS\, MyMi\, Buc
- ks App\nhttps://www.espn.com/nba/game/_/gameId/401910166
+DESCRIPTION:Milwaukee Bucks at San Antonio Spurs\nTV: NBA League Pass\, DAZ
+ N SAS\, MyMi\, Bucks App\nhttps://www.espn.com/nba/game/_/gameId/401910166
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910176-spurs@sports-cal
@@ -418,8 +419,8 @@ DTSTART:20261224T003000Z
 DTEND:20261224T030000Z
 SUMMARY:SA @ BKN
 LOCATION:Barclays Center\, Brooklyn\, NY
-DESCRIPTION:San Antonio Spurs at Brooklyn Nets\nTV: DAZN (YES)\nhttps://www
- .espn.com/nba/game/_/gameId/401910176
+DESCRIPTION:San Antonio Spurs at Brooklyn Nets\nTV: NBA League Pass\, DAZN 
+ (YES)\nhttps://www.espn.com/nba/game/_/gameId/401910176
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401909097-spurs@sports-cal
@@ -438,8 +439,8 @@ DTSTART:20261228T000000Z
 DTEND:20261228T023000Z
 SUMMARY:ATL @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:Atlanta Hawks at San Antonio Spurs\nTV: DAZN SAS\nhttps://www.e
- spn.com/nba/game/_/gameId/401910202
+DESCRIPTION:Atlanta Hawks at San Antonio Spurs\nTV: NBA League Pass\, DAZN 
+ SAS\nhttps://www.espn.com/nba/game/_/gameId/401910202
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910215-spurs@sports-cal
@@ -448,8 +449,8 @@ DTSTART:20261230T010000Z
 DTEND:20261230T033000Z
 SUMMARY:SA @ MEM
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: DAZN MEM\, DAZN SAS
- \nhttps://www.espn.com/nba/game/_/gameId/401910215
+DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: NBA League Pass\, D
+ AZN MEM\, DAZN SAS\nhttps://www.espn.com/nba/game/_/gameId/401910215
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910226-spurs@sports-cal
