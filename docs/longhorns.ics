@@ -158,5 +158,16 @@ SUMMARY:BOIS @ TEX
 LOCATION:DKR-Texas Memorial Stadium\, Austin\, TX
 DESCRIPTION:Boise State Broncos at Texas Longhorns\nBowls\nTV: TNT\, ERADM\
  nhttps://www.espn.com/college-football/game/_/gameId/401874297
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401874321-longhorns@sports-cal
+DTSTAMP:20270102T010000Z
+DTSTART:20270102T010000Z
+DTEND:20270102T043000Z
+SUMMARY:TEX VS WAKE
+LOCATION:Rose Bowl\, Pasadena\, CA
+DESCRIPTION:Texas Longhorns at Wake Forest Demon Deacons\nBowls\nTV: ESPN\n
+ https://www.espn.com/college-football/game/_/gameId/401874321
 END:VEVENT
 END:VCALENDAR
