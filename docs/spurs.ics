@@ -432,8 +432,8 @@ DTSTART:20261225T170000Z
 DTEND:20261225T193000Z
 SUMMARY:SA @ NY
 LOCATION:Madison Square Garden\, New York\, NY
-DESCRIPTION:San Antonio Spurs at New York Knicks\nTV: ABC\, ESPN\nhttps://w
- ww.espn.com/nba/game/_/gameId/401909097
+DESCRIPTION:San Antonio Spurs at New York Knicks\nTV: ABC\, ERADM\, ESPN\nh
+ ttps://www.espn.com/nba/game/_/gameId/401909097
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910202-spurs@sports-cal
