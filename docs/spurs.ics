@@ -582,8 +582,8 @@ DTSTART:20270128T010000Z
 DTEND:20270128T033000Z
 SUMMARY:CHA @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
-DESCRIPTION:Charlotte Hornets at San Antonio Spurs\nTV: DAZN SAS\, DAZN CHA
- \nhttps://www.espn.com/nba/game/_/gameId/401910433
+DESCRIPTION:Charlotte Hornets at San Antonio Spurs\nTV: DAZN SAS\nhttps://w
+ ww.espn.com/nba/game/_/gameId/401910433
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910453-spurs@sports-cal
