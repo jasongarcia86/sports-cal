@@ -202,6 +202,7 @@ SUMMARY:JAX @ DAL
 LOCATION:AT&T Stadium\, Arlington\, TX
 DESCRIPTION:Jacksonville Jaguars at Dallas Cowboys\nWeek 16\nTV: NBC\nhttps
  ://www.espn.com/nfl/game/_/gameId/401873154
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401873165-cowboys@sports-cal

@@ -446,6 +446,7 @@ SUMMARY:ATL @ SA
 LOCATION:Frost Bank Center\, San Antonio\, TX
 DESCRIPTION:Atlanta Hawks at San Antonio Spurs\nTV: NBA League Pass\, DAZN 
  SAS\nhttps://www.espn.com/nba/game/_/gameId/401910202
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910215-spurs@sports-cal
