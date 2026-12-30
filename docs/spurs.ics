@@ -686,8 +686,8 @@ DTSTART:20270218T010000Z
 DTEND:20270218T033000Z
 SUMMARY:SA @ MEM
 LOCATION:FedExForum\, Memphis\, TN
-DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: DAZN MEM\, DAZN SAS
- \nhttps://www.espn.com/nba/game/_/gameId/401910590
+DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: DAZN SAS\nhttps://w
+ ww.espn.com/nba/game/_/gameId/401910590
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910596-spurs@sports-cal
