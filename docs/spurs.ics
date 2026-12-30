@@ -457,6 +457,7 @@ SUMMARY:SA @ MEM
 LOCATION:FedExForum\, Memphis\, TN
 DESCRIPTION:San Antonio Spurs at Memphis Grizzlies\nTV: NBA League Pass\, D
  AZN MEM\, DAZN SAS\nhttps://www.espn.com/nba/game/_/gameId/401910215
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910226-spurs@sports-cal
