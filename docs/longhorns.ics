@@ -162,12 +162,12 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401874321-longhorns@sports-cal
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T043000Z
+DTSTAMP:20270102T210000Z
+DTSTART:20270102T210000Z
+DTEND:20270103T003000Z
 SUMMARY:TEX VS WAKE
 LOCATION:Rose Bowl\, Pasadena\, CA
-DESCRIPTION:Texas Longhorns at Wake Forest Demon Deacons\nBowls\nTV: ESPN\,
-  ERADM\nhttps://www.espn.com/college-football/game/_/gameId/401874321
+DESCRIPTION:Texas Longhorns at Wake Forest Demon Deacons\nBowls\nTV: ABC\, 
+ ERADM\nhttps://www.espn.com/college-football/game/_/gameId/401874321
 END:VEVENT
 END:VCALENDAR
