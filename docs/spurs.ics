@@ -479,6 +479,7 @@ SUMMARY:SA @ WSH
 LOCATION:Capital One Arena\, Washington\, DC
 DESCRIPTION:San Antonio Spurs at Washington Wizards\nTV: NBA TV\, DAZN SAS\
  , MNMT\nhttps://www.espn.com/nba/game/_/gameId/401910235
+STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401910257-spurs@sports-cal
